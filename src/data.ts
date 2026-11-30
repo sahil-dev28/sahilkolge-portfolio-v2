@@ -116,7 +116,7 @@ export const PROJECTS: Project[] = [
 export const SKILLS: Skill[] = [
   {
     label: "Frontend",
-    items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
+    items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "React Router"],
   },
   {
     label: "State and data",
@@ -129,8 +129,12 @@ export const SKILLS: Skill[] = [
       "Zod",
     ],
   },
-  { label: "Backend", items: ["Node.js", "Express", "MongoDB", "Mongoose"] },
-  { label: "Tools", items: ["Git", "GitHub", "Figma", "Claude Code"] },
+  { label: "Backend", items: ["Node.js", "Express", "MongoDB", "Mongoose", "Prisma"] },
+  { label: "Integrations", items: ["Gemini Live API", "Razorpay", "Leaflet"] },
+  {
+    label: "Tools",
+    items: ["Git", "GitHub", "Turborepo", "Vercel", "Render", "Figma", "Claude Code"],
+  },
 ];
 
 export const CERTS: Cert[] = [
