@@ -21,6 +21,8 @@ export interface CaseStudy {
   projectId: ProjectId;
   tags: string[];
   meta: { label: string; value: string }[];
+  // Three short lines for skimmers: what it is, the hardest problem, one number.
+  summary?: string[];
   problem: string;
   approach: string;
   architecture: { label: string; items: string[] }[];

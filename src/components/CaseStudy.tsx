@@ -88,6 +88,18 @@ export default function CaseStudy() {
         </aside>
 
         <div className="flex min-w-0 flex-col gap-12 lg:col-start-1 lg:row-start-1">
+          {study.summary && (
+            <Block label="in short">
+              <ul className="m-0 flex list-none flex-col gap-2 p-0">
+                {study.summary.map((line) => (
+                  <li key={line} className="border-l-2 border-rule pl-3">
+                    {renderInline(line)}
+                  </li>
+                ))}
+              </ul>
+            </Block>
+          )}
+
           {figures("hero")}
 
           <Block label="problem">
