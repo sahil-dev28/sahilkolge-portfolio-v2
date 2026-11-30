@@ -11,6 +11,11 @@ export const urbanEstate: CaseStudy = {
     { label: "context", value: "Personal project" },
     { label: "timeline", value: "1 month" },
   ],
+  summary: [
+    "A rental marketplace frontend: tenants search properties on a map and apply, landlords list and edit them.",
+    "Hardest part: every filter lives in the URL, so any search can be shared as a link, bookmarked, or undone with Back.",
+    "Map pins come from a free geocoding service limited to one request a second, queued and cached so repeat visits load instantly.",
+  ],
   problem:
     "Property search depends on its filters. If filters live in component state, a search can't be shared as a link, bookmarked, or undone with the Back button. Listings only store a free-text address, so to show them on a map the browser has to geocode each address (turn it into map coordinates) using a free service with a strict rate limit. And moving to the next page of results shouldn't blank the list each time.",
   approach:
