@@ -1,4 +1,4 @@
-export type ProjectId = "p1" | "p2" | "p3" | "p4" | "p5";
+export type ProjectId = "p1" | "p2" | "p3" | "p4" | "p5" | "p6";
 
 export interface Project {
   id: ProjectId;
@@ -34,6 +34,18 @@ export const BIO =
 export const TAGLINE = "Full stack developer in Mumbai, open to roles.";
 
 export const PROJECTS: Project[] = [
+  {
+    id: "p6",
+    title: "Aura Assist",
+    year: "2026",
+    oneLine:
+      "A voice support agent you talk to in the browser. It looks up orders while you talk, and it can't break the refund rules.",
+    hardPart:
+      "The browser streams audio straight to Gemini Live with a single-use token that locks the prompt and tools. Cancel, return and damage rules run as tested server code, so the agent explains each decision but never makes it.",
+    stack: ["Next.js", "Express", "Gemini Live", "Turborepo"],
+    liveUrl: "https://aura-voice-agent-web.vercel.app",
+    repoUrl: "https://github.com/sahil-dev28/aura-voice-agent",
+  },
   {
     id: "p1",
     title: "WorkSphere",
