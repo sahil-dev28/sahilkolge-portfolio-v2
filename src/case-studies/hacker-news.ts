@@ -10,6 +10,11 @@ export const hackerNews: CaseStudy = {
     { label: "built", value: "Frontend, on the public Algolia HN API" },
     { label: "context", value: "Personal project" },
   ],
+  summary: [
+    "My first big build: browse Hacker News stories by popularity or date, for the last day, week, month, year or any custom range.",
+    "Hardest part: keeping sort, search, date range and page in step, so a new search never asks for a page that doesn't exist.",
+    "Every view is cached on its own, and search waits until you stop typing instead of sending a request per key press.",
+  ],
   problem:
     "Hacker News has years of stories, but its own site has no way to browse the most popular ones from a given time period, like last week. I rebuilt this kind of search on Algolia's public HN API to learn what it takes: the client has to keep sort, search, date range and page in step. Change one and the others must update too, or you end up asking for page 40 of a search that has three results.",
   approach:
