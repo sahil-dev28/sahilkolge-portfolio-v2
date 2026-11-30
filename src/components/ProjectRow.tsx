@@ -11,7 +11,6 @@ export default function ProjectRow({ p }: { p: Project }) {
         <span className="font-mono text-xs text-muted">{p.year}</span>
       </div>
       <p className="m-0">{renderInline(p.oneLine)}</p>
-      <p className="m-0">{renderInline(p.hardPart)}</p>
       <p className="m-0 font-mono text-xs text-muted">{p.stack.join(" · ")}</p>
       <LinkRow links={projectLinks(p.liveUrl, p.repoUrl, p.caseStudyUrl)} className="text-[15px]" />
     </article>
