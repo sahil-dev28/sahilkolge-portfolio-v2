@@ -11,6 +11,11 @@ export const auraAssist: CaseStudy = {
     { label: "context", value: "Hiring assignment" },
     { label: "timeline", value: "4 days" },
   ],
+  summary: [
+    "A voice agent that answers a skincare brand's support calls in the browser: order status, cancellations, returns and damaged items.",
+    "Hardest part: an agent that can't be argued into a refund. The rules run as tested code on the server, and the agent only explains the answer.",
+    "Replies in about 1.4 seconds after the customer stops talking. Built in 4 days as a hiring assignment.",
+  ],
   problem:
     "A skincare brand wants a voice agent that answers support calls in the browser: where is my order, can I return this, can I cancel. A voice model will happily agree to a refund the policy doesn't allow if the customer pushes hard enough, and it can make up an order status that sounds right. Voice also has to feel like a phone call: short replies, no long pauses, and the customer must be able to talk over the agent. The task was a hiring assignment: build it in four days, with an Indian-English voice and a structured summary at the end of every call.",
   approach:
