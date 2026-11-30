@@ -98,12 +98,11 @@ export const auraAssist: CaseStudy = {
   ],
   screens: [
     {
-      src: `${dir}/00-call-poster.webp`,
-      video: `${dir}/00-call.mp4`,
-      alt: "Recorded voice call with Aria: order lookup, a refused return, a cancellation, a Hinglish question, then the call summary",
-      caption: "a full recorded call, with sound: order lookup, refused return, cancellation, Hinglish, summary",
-      width: 1280,
-      height: 692,
+      src: `${dir}/01-idle.webp`,
+      alt: "Aura Assist start screen with the call button, suggested questions and four test orders",
+      caption: "start screen: call or type, with test orders",
+      width: 1440,
+      height: 900,
       placement: "hero",
     },
     {
