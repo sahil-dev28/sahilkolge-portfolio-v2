@@ -22,17 +22,33 @@ function Figure({ s, n }: { s: Screen; n: number }) {
   const hero = s.placement === "hero";
   return (
     <figure className="m-0 flex flex-col gap-2">
-      <a href={s.src} target="_blank" rel="noreferrer" aria-label={`Open full size: ${s.alt}`}>
-        <img
-          src={s.src}
-          alt={s.alt}
+      {s.video ? (
+        // Nothing downloads until play is pressed; the screenshot stands in until then.
+        <video
+          controls
+          playsInline
+          preload="none"
+          poster={s.src}
           width={s.width}
           height={s.height}
-          loading={hero ? "eager" : "lazy"}
-          decoding="async"
-          className="block h-auto w-full border border-rule"
-        />
-      </a>
+          aria-label={s.alt}
+          className="block h-auto w-full border border-rule bg-rule"
+        >
+          <source src={s.video} type="video/mp4" />
+        </video>
+      ) : (
+        <a href={s.src} target="_blank" rel="noreferrer" aria-label={`Open full size: ${s.alt}`}>
+          <img
+            src={s.src}
+            alt={s.alt}
+            width={s.width}
+            height={s.height}
+            loading={hero ? "eager" : "lazy"}
+            decoding="async"
+            className="block h-auto w-full border border-rule"
+          />
+        </a>
+      )}
       <figcaption className="font-mono text-[13px] text-muted">
         fig. {n} · {s.caption}
       </figcaption>

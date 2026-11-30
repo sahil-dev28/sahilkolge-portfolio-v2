@@ -10,6 +10,8 @@ export interface Screen {
   height: number;
   // Where the figure sits: under the header, after architecture, or after hard problems.
   placement: Placement;
+  // An MP4 that plays in place of the image; the image becomes its poster.
+  video?: string;
 }
 
 // Ends in a fix, a trade-off (when the problem was left on purpose), or a fix then its trade-off.
