@@ -45,6 +45,7 @@ export const PROJECTS: Project[] = [
     stack: ["Next.js", "Express", "Gemini Live", "Turborepo"],
     liveUrl: "https://aura-voice-agent-web.vercel.app",
     repoUrl: "https://github.com/sahil-dev28/aura-voice-agent",
+    caseStudyUrl: "/work/aura-assist",
   },
   {
     id: "p1",
