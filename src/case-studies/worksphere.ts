@@ -11,6 +11,11 @@ export const worksphere: CaseStudy = {
     { label: "context", value: "Hiring assignment" },
     { label: "timeline", value: "1 week" },
   ],
+  summary: [
+    "An employee management system with three roles: super admin, HR manager and employee.",
+    "Hardest part: the API checks every permission and reporting rule again, so nobody can give themselves a higher role from the browser's developer tools.",
+    "60 employees across 7 departments, live with a one-click demo login for each role. Built in one week as a hiring assignment.",
+  ],
   problem:
     "Three roles (super admin, HR manager and employee) see the same employee records, but each role is allowed to do different things. If those permission checks live only in the frontend, anyone can open the browser's developer tools, call the API directly and give themselves a higher role. The org chart has a similar weak spot: it is built from each employee's manager link, so one broken link can stop the whole tree from rendering. The task was a hiring assignment: build an employee management system in one week.",
   approach:
