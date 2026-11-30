@@ -11,6 +11,11 @@ export const philkart: CaseStudy = {
     { label: "context", value: "Hiring assignment" },
     { label: "timeline", value: "4 days" },
   ],
+  summary: [
+    "A product catalog that can generate hundreds of thousands of products in the background while people browse it.",
+    "Hardest part: paging that never repeats or skips a product while new ones are added, using cursors instead of skip and limit.",
+    "More than 500,000 products live, with six sort orders and a category filter. Built in 4 days as a hiring assignment.",
+  ],
   problem:
     "A product catalog that keeps growing while people browse it. The app can add hundreds of thousands of products in the background. With plain skip-and-limit paging, page 3 means \"skip the first 40 rows and take the next 20\", so every new product shifts the rows and you see the same product twice or miss one. Creating that many products on demand also must not make other requests wait. The task was a hiring assignment, due in four days.",
   approach:
