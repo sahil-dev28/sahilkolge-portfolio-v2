@@ -104,7 +104,7 @@ export const PROJECTS: Project[] = [
     title: "Hacker News Clone",
     year: "2025",
     oneLine:
-      "Search, sort, filter and paginate every Hacker News story, from all-time popular to a custom date range.",
+      "My first big build: search, sort, filter and paginate every Hacker News story, from all-time popular to a custom date range.",
     hardPart:
       "One composite query key covers sort, search, page and date window, so every view caches on its own. Changing any filter resets to page 1, so you never land on an empty page.",
     stack: ["React", "TanStack Query", "Zustand"],
