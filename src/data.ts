@@ -31,7 +31,8 @@ export interface Contact {
 export const BIO =
   "I build and deploy web apps end to end, with React and Next.js on the front and Node, Express and MongoDB behind them. I keep important rules on the server, design data so it stays fast as it grows, and think about what happens when two requests hit at the same time. I use AI agents daily to work faster, while I own the plan, the review and the result.";
 
-export const TAGLINE = "Full stack developer in Mumbai, open to roles.";
+export const TAGLINE =
+  "Full stack developer in Mumbai. Open to full-time roles, on-site or remote, and can join immediately.";
 
 export const PROJECTS: Project[] = [
   {

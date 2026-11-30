@@ -33,7 +33,7 @@ export default function Contact() {
         >
           <span aria-live="polite">{copied ? "Copied" : "Copy"}</span>
         </button>
-        . I'm open to full stack roles.
+        . I'm open to full-time full stack roles and can join immediately.
       </p>
     </Section>
   );
